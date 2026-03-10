@@ -1,0 +1,14 @@
+{
+  "domain": "ac.io",
+  "project": "All inCreadible",
+  "allocations": {
+    "staticToken_mining_app": "15.00%",
+    "sub_domain_gamebox_edu_org": "25.00%",
+    "taxes_and_revenue": "18.00%",
+    "maintenance": "10.00%",
+    "payments": "8.00%",
+    "development": "0.75%",
+    "idle_remainder": "23.25%"
+  },
+  "total": "100.00%"
+}
